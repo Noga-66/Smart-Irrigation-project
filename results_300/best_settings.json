@@ -1,0 +1,26 @@
+{
+  "GA": {
+    "pop_size": 10,
+    "mutation_prob": 0.4
+  },
+  "PSO": {
+    "inertia": 0.4,
+    "c1": 1.5
+  },
+  "DE": {
+    "F": 0.5,
+    "CR": 0.8
+  },
+  "GWO": {
+    "pack_size": 20,
+    "a_max": 1.0
+  },
+  "SA": {
+    "temp_start": 0.001,
+    "step_frac": 0.02
+  },
+  "ACO": {
+    "archive_size": 20,
+    "locality": 0.1
+  }
+}

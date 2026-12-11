@@ -1,0 +1,6 @@
+# Tested with these versions (Python 3.12). Older Streamlit releases may not accept width="stretch".
+streamlit>=1.68
+plotly>=7.2
+scipy
+pandas
+numpy

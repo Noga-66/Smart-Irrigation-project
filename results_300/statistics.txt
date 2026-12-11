@@ -1,0 +1,12 @@
+Friedman test, six tuned algorithms, 240 paired blocks: chi2 = 900.00, p = 2.66e-192
+Pairwise Wilcoxon with Holm correction: 15 of 15 pairs significant
+Effect of settings, GA (9 settings, tuning runs): Kruskal-Wallis H = 51.89, p = 1.76e-08
+Effect of settings, PSO (9 settings, tuning runs): Kruskal-Wallis H = 411.38, p = 6.89e-84
+Effect of settings, DE (9 settings, tuning runs): Kruskal-Wallis H = 66.64, p = 2.29e-11
+Effect of settings, GWO (9 settings, tuning runs): Kruskal-Wallis H = 276.69, p = 3.73e-55
+Effect of settings, SA (9 settings, tuning runs): Kruskal-Wallis H = 499.72, p = 8.07e-103
+Effect of settings, ACO (9 settings, tuning runs): Kruskal-Wallis H = 273.05, p = 2.21e-54
+Diversity preservation, GA: Wilcoxon p = 1.23e-05; mean gap 0.1538% without vs 0.2403% with
+Diversity preservation, PSO: Wilcoxon p = 2.78e-12; mean gap 0.0047% without vs 0.0092% with
+Diversity preservation, DE: Wilcoxon p = 0.579; mean gap 0.5381% without vs 0.5458% with
+Diversity preservation, GWO: Wilcoxon p = 1.2e-07; mean gap 0.0235% without vs 0.0389% with
