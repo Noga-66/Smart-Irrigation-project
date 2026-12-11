@@ -11,3 +11,5 @@
 - `core.py`: the notebook's pipeline (ETo, soil water, fuzzy priority, six optimisers). The optimiser and pipeline functions match the notebook.
 - `app.py`: pages for the dashboard. The data is checked first; if a check fails (for example -999 values), the dashboard stops, the same as the notebook does.
 - Irrigation Schedule uses the notebook's rule: the tuned algorithm with the lowest mean test gap, tuned settings, 5 seeds, 3000 evaluations.
+
+live demo(https://smart-irrigation-project-66.streamlit.app/)
